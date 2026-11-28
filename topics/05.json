@@ -1,38 +1,41 @@
 {
  "id": "05",
- "title_kn": "ಸ್ನೇಹ ಬೊಕ್ಕ ಮೋಸ",
- "title_en": "Rani Abbakka 4/5: Allies and Betrayal (Tulu)",
+ "title_kn": "ಸ್ನೇಹ ಮತ್ತು ಮೋಸ",
+ "title_en": "Rani Abbakka 4/5: Allies and Betrayal (Kannada)",
+ "art": "warm painted 2D animation, coastal Karnataka palette: deep blue sea, red laterite, green coconut groves, gold for royalty; soft cinematic lighting; stylised only: fire, silhouettes, smoke; no blood or gore",
+ "character": "dignified Tuluva queen in her 30s-40s, coastal-style saree tied for movement, simple gold jewellery, sword at waist, determined expression.",
+ "seed": 4103,
  "phrases": [
   {
-   "text": "ಅಬ್ಬಕ್ಕ ಒಂಟಿಯಾದ್ ಪಾಡ್ಯೊಣ್ಣುಜಲ್. ಕಲ್ಲಿಕೋಟೆದ ಸಾಮೂದಿರಿ ಬೊಕ್ಕ ಬಿಜಾಪುರದ ಸುಲ್ತಾನನೊಟ್ಟುಗು ಸ್ನೇಹ ಮಲ್ತಲ್.",
+   "text": "ಅಬ್ಬಕ್ಕ ಒಂಟಿಯಾಗಿ ಹೋರಾಡಲಿಲ್ಲ. ಕಲ್ಲಿಕೋಟೆಯ ಸಾಮೂದಿರಿ ಮತ್ತು ಬಿಜಾಪುರದ ಸುಲ್ತಾನರೊಂದಿಗೆ ಸ್ನೇಹ ಮಾಡಿಕೊಂಡಳು.",
    "shot": 0,
    "pause_after": 1.5
   },
   {
-   "text": "ಸಾಮೂದಿರಿನ ನೌಕಾ ಸೇನಾಪತಿ ಕುಟ್ಟಿ ಪೋಕರ್ ಮರಕ್ಕಾರ್ ಆಲೆಗಾದ್ ಪಾಡ್ಯೊಂಡೆ… ಬೊಕ್ಕ ಆ ಯುದ್ಧೊಡು ಪ್ರಾಣ ಕೊರಿಯೆ.",
+   "text": "ಸಾಮೂದಿರಿಯ ನೌಕಾ ಸೇನಾಪತಿ ಕುಟ್ಟಿ ಪೋಕರ್ ಮರಕ್ಕಾರ್ ಅವಳಿಗಾಗಿ ಹೋರಾಡಿದ… ಮತ್ತು ಆ ಯುದ್ಧದಲ್ಲಿ ಪ್ರಾಣ ಕೊಟ್ಟ.",
    "shot": 1,
    "pause_after": 1.5
   },
   {
-   "text": "ಅಬ್ಬಕ್ಕನ ಸೈನ್ಯ ಮಂಗಳೂರುದ ಪೋರ್ಚುಗೀಸ್ ಕೋಟೆಗ್ಲಾ ಧಾಳಿ ಮಲ್ತ್ಂಡ್. ಪೋರ್ಚುಗೀಸ್‌ಲು ಕೋಟೆ ಬುಡುದು ಪೋಯೆರ್.",
+   "text": "ಅಬ್ಬಕ್ಕಳ ಸೈನ್ಯ ಮಂಗಳೂರಿನ ಪೋರ್ಚುಗೀಸ್ ಕೋಟೆಯ ಮೇಲೂ ದಾಳಿ ಮಾಡಿತು. ಪೋರ್ಚುಗೀಸರು ಕೋಟೆ ಬಿಟ್ಟು ಓಡಿದರು.",
    "shot": 2,
    "pause_after": 1.5
   },
   {
-   "text": "ಆಂಡ ಯುದ್ಧೊಡು ಸೋಲಾವೆರೆ ಆವಂದಿನಕುಲು ಮೋಸೊಗು ಕೈ ಪಾಡಿಯೆರ್. ಆಲೆನ ಮುಂಚಿನ ಕಂಡನಿ, ಮಂಗಳೂರುದ ಅರಸೆ, ಪೋರ್ಚುಗೀಸ್‌ಲೆನೊಟ್ಟುಗು ಸೇರಿಯೆ.",
+   "text": "ಯುದ್ಧದಲ್ಲಿ ಸೋಲಿಸಲಾಗದವರು ಮೋಸಕ್ಕೆ ಕೈಹಾಕಿದರು. ಅವಳ ಹಿಂದಿನ ಗಂಡ, ಮಂಗಳೂರಿನ ಅರಸ, ಪೋರ್ಚುಗೀಸರೊಂದಿಗೆ ಸೇರಿಕೊಂಡ.",
    "shot": 3,
-   "card": "ಮೋಸ = Betrayal",
+   "card": "ಮೋಸ!",
    "pause_after": 1.5
   },
   {
-   "text": "ಅಬ್ಬಕ್ಕ ಸೆರೆ ಸಿಕ್ಕಿಯಲ್. ಆಂಡ ಜೈಲ್‌ಡ್ಲಾ ಆಲ್ ಸೋಲ್ ಒಪ್ಪಿಜಲ್ – ಕಡೆತ ಉಸಿರ್ ಮುಟ್ಟ ಪಾಡ್ಯೊಂಡೆ ಸೈತಲ್ ಪನ್ಪುಂಡು ಕತೆ.",
+   "text": "ಅಬ್ಬಕ್ಕ ಸೆರೆಸಿಕ್ಕಳು. ಆದರೆ ಸೆರೆಮನೆಯಲ್ಲೂ ಅವಳು ಸೋಲು ಒಪ್ಪಲಿಲ್ಲ – ಕೊನೆಯ ಉಸಿರಿನವರೆಗೂ ಹೋರಾಡುತ್ತಲೇ ಮಡಿದಳು ಎನ್ನುತ್ತದೆ ಕಥೆ.",
    "shot": 4,
-   "pause_after": 1.5
+   "pause_after": 1.0
   },
   {
-   "text": "ರಾಣಿ ಸೈತಲ್… ಆಂಡ ಆಲೆನ ಕೆಚ್ಚ್ ಸಾಯಿಜಿ.",
+   "text": "ರಾಣಿ ಮಡಿದಳು… ಆದರೆ ಅವಳ ಧೈರ್ಯ ಸಾಯಲಿಲ್ಲ.",
    "shot": 5,
-   "card": "ಬರ್ಪಿನ ಭಾಗೊಡು…"
+   "card": "ಮುಂದಿನ ಭಾಗದಲ್ಲಿ…"
   }
  ],
  "shots": [
@@ -40,36 +43,76 @@
    "q": [
     "Zamorin of Calicut",
     "Gol Gumbaz Bijapur"
+   ],
+   "prompt": "Messengers on horseback and boats setting out; an old map with glowing lines linking Ullal, Calicut and Bijapur",
+   "move": "right",
+   "fx": [
+    "lamp",
+    "motes"
    ]
   },
   {
    "q": [
     "Kunjali Marakkar",
     "Kunjali Marakkar memorial Kottakkal"
+   ],
+   "prompt": "A Malabar naval commander leading swift war boats into battle beside Ullal ships",
+   "move": "left",
+   "fx": [
+    "water",
+    "smoke"
    ]
   },
   {
    "q": [
     "Mangalore fort",
     "Sultan Battery Mangalore"
+   ],
+   "prompt": "Ullal forces attacking a Portuguese fort at Mangaluru, Portuguese soldiers abandoning it",
+   "move": "in",
+   "fx": [
+    "smoke",
+    "embers",
+    "shake"
    ]
   },
   {
    "q": [
     "Portuguese India coin",
     "Old Goa"
+   ],
+   "prompt": "Shadowy secret meeting: a coastal king in royal dress handing over a document to Portuguese officers, a bag of coins on the table",
+   "move": "right",
+   "fx": [
+    "night",
+    "lamp"
    ]
   },
   {
    "q": [
     "Fort Aguada jail",
     "Stone prison cell"
-   ]
+   ],
+   "prompt": "The queen in chains with her head held high, led into a stone prison, the cell door closing",
+   "move": "in",
+   "fx": [
+    "night",
+    "lamp",
+    "motes"
+   ],
+   "hero": true
   },
   {
    "q": [
     "Oil lamp flame",
     "Diya lamp"
+   ],
+   "prompt": "Black screen with a single oil-lamp flame still burning",
+   "move": "in",
+   "fx": [
+    "night",
+    "lamp",
+    "embers"
    ]
   }
  ],

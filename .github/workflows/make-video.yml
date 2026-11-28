@@ -12,6 +12,11 @@ on:
         type: choice
         options: [Suresh, Anu, Chetan, Vidya]
         default: Suresh
+      style:
+        description: "animated = free AI paintings with motion; photo = Wikimedia Commons photos"
+        type: choice
+        options: [animated, photo]
+        default: animated
 
 jobs:
   video:
@@ -51,18 +56,19 @@ jobs:
           pip install -q "torch==2.5.1" "torchaudio==2.5.1" --index-url https://download.pytorch.org/whl/cpu
           pip install -q "numpy<2" git+https://github.com/huggingface/parler-tts.git
           pip install -q "sentencepiece==0.2.0"
-          pip install -q soundfile pillow requests playwright
+          pip install -q soundfile pillow requests playwright "opencv-python-headless==4.10.0.84"
           python -m playwright install --with-deps chromium
           python -c "import torch, torchaudio; print('torch', torch.__version__, 'torchaudio', torchaudio.__version__)"
 
       - name: Make video
         env:
           SPEAKER: ${{ github.event.inputs.speaker }}
+          STYLE: ${{ github.event.inputs.style }}
         run: python scripts/make_video.py --topic "${{ github.event.inputs.topic }}"
 
       - name: Download the video from here (kept 7 days)
         uses: actions/upload-artifact@v4
         with:
-          name: manndakathe-${{ github.event.inputs.topic }}-${{ github.event.inputs.speaker }}
+          name: manndakathe-${{ github.event.inputs.topic }}-${{ github.event.inputs.style }}-${{ github.event.inputs.speaker }}
           path: out/
           retention-days: 7

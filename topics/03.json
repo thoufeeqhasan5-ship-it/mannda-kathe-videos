@@ -1,40 +1,43 @@
 {
  "id": "03",
- "title_kn": "ಕಪ್ಪ ಕೊರಯೆ!",
- "title_en": "Rani Abbakka 2/5: I Will Not Pay! (Tulu)",
+ "title_kn": "ಕಪ್ಪ ಕೊಡುವುದಿಲ್ಲ!",
+ "title_en": "Rani Abbakka 2/5: I Will Not Pay! (Kannada)",
+ "art": "warm painted 2D animation, coastal Karnataka palette: deep blue sea, red laterite, green coconut groves, gold for royalty; soft cinematic lighting; stylised only: fire, silhouettes, smoke; no blood or gore",
+ "character": "dignified Tuluva queen in her 30s-40s, coastal-style saree tied for movement, simple gold jewellery, sword at waist, determined expression.",
+ "seed": 4101,
  "phrases": [
   {
-   "text": "\"ಪೋರ್ಚುಗೀಸ್‌ಲೆಗ್ ಕಪ್ಪ ಕೊರೊಡು!\" – ಉಂದು ಆರೆನ ಆಜ್ಞೆ.",
+   "text": "\"ಪೋರ್ಚುಗೀಸರಿಗೆ ಕಪ್ಪ ಕೊಡಬೇಕು!\" – ಇದು ಅವರ ಆಜ್ಞೆ.",
    "shot": 0,
-   "pause_after": 1.0
+   "pause_after": 1.2
   },
   {
-   "text": "ಗೋವಾನ್ ದೆತ್ತೊಂಡಿನ ಪೋರ್ಚುಗೀಸ್‌ಲು, ಕಡಲ ತಡಿತ ಬಂದರ್‌ಲೆನ್ ಒಂಜೊಂಜಾದ್ ವಶ ಮಲ್ತೊಂದು ಬತ್ತೆರ್. ಕಪ್ಪಲ್ ಪೋವೊಡಂಡ ಆರೆನ ಪರವಾನಗಿ ಬೋಡು.",
-   "shot": 1,
-   "pause_after": 0.7
+   "text": "ಗೋವಾವನ್ನು ವಶಪಡಿಸಿಕೊಂಡ ಪೋರ್ಚುಗೀಸರು, ಕರಾವಳಿಯ ಬಂದರುಗಳನ್ನು ಒಂದೊಂದಾಗಿ ವಶ ಮಾಡಿಕೊಂಡು ಬಂದರು. ಯಾವುದೇ ಹಡಗು ಹೋಗಬೇಕಾದರೆ ಅವರ ಪರವಾನಗಿ ಬೇಕಿತ್ತು.",
+   "shot": 1
   },
   {
-   "text": "ಆಂಡ ಅಬ್ಬಕ್ಕ ತಲೆ ಬಾಗಾಯಿಜಲ್. \"ಎನ್ನ ಮಣ್ಣ್‌ದ ಮಿತ್ತ್ ಎನ್ನ ಜನೊಕುಲೆನ ಹಕ್ಕ್. ಕಪ್ಪ ಕೊರಯೆ!\"",
+   "text": "ಆದರೆ ಅಬ್ಬಕ್ಕ ತಲೆಬಾಗಲಿಲ್ಲ. \"ನನ್ನ ಮಣ್ಣಿನ ಮೇಲೆ ನನ್ನ ಜನರದ್ದೇ ಹಕ್ಕು. ಕಪ್ಪ ಕೊಡುವುದಿಲ್ಲ!\"",
    "shot": 2,
-   "card": "\"ಕಪ್ಪ ಕೊರಯೆ!\"",
+   "card": "\"ಕಪ್ಪ ಕೊಡುವುದಿಲ್ಲ!\"",
    "pause_after": 1.5
   },
   {
-   "text": "ಆಲೆನ ಸೈನ್ಯೊಡು ಜೈನೆರ್, ಹಿಂದುಲು, ಮುಸಲ್ಮಾನೆರ್, ಮೀನ್ ಪತ್ತುನಾಕುಲು – ಮಾತೆರ್ಲಾ ಒಟ್ಟುಗು ಇತ್ತೆರ್.",
+   "text": "ಅವಳ ಸೈನ್ಯದಲ್ಲಿ ಜೈನರು, ಹಿಂದೂಗಳು, ಮುಸಲ್ಮಾನರು, ಮೀನುಗಾರರು – ಎಲ್ಲರೂ ಒಟ್ಟಾಗಿ ಇದ್ದರು.",
    "shot": 3,
-   "card": "ಒಟ್ಟುಗು = Together",
+   "card": "ಎಲ್ಲರೂ ಒಟ್ಟಾಗಿ",
    "pause_after": 1.5
   },
   {
-   "text": "ಸಾವಿರದ ಐನೂದು ಐವತ್ತೈನಡ್ ಪೋರ್ಚುಗೀಸ್ ಅಡ್ಮಿರಲ್ ದೊಂ ಅಲ್ವಾರೊ ದ ಸಿಲ್ವೇರಾ ಉಳ್ಳಾಲೊಗು ಧಾಳಿ ಮಲ್ತೆ. ಆಂಡ ಅಬ್ಬಕ್ಕನ ಸೈನ್ಯ ಆರೆನ್ ಪಿರ ಕಡಪುಡಿಂಡ್!",
+   "text": "1555ರಲ್ಲಿ ಪೋರ್ಚುಗೀಸ್ ಅಡ್ಮಿರಲ್ ದೊಂ ಅಲ್ವಾರೊ ದ ಸಿಲ್ವೇರಾ ಉಳ್ಳಾಲದ ಮೇಲೆ ದಾಳಿ ಮಾಡಿದ. ಆದರೆ ಅಬ್ಬಕ್ಕಳ ಸೈನ್ಯ ಅವರನ್ನು ಹಿಮ್ಮೆಟ್ಟಿಸಿತು!",
    "shot": 4,
-   "card": "1555 · First victory",
+   "say": "ಸಾವಿರದ ಐನೂರ ಐವತ್ತೈದರಲ್ಲಿ ಪೋರ್ಚುಗೀಸ್ ಅಡ್ಮಿರಲ್ ದೊಂ ಅಲ್ವಾರೊ ದ ಸಿಲ್ವೇರಾ ಉಳ್ಳಾಲದ ಮೇಲೆ ದಾಳಿ ಮಾಡಿದ. ಆದರೆ ಅಬ್ಬಕ್ಕಳ ಸೈನ್ಯ ಅವರನ್ನು ಹಿಮ್ಮೆಟ್ಟಿಸಿತು!",
+   "card": "1555 · ಮೊದಲ ಗೆಲುವು",
    "pause_after": 1.5
   },
   {
-   "text": "ಪೋರ್ಚುಗೀಸ್‌ಲು ಸುಮ್ಮ ಕುಲ್ಲಿಜೆರ್… ಆರ್ ಮಲ್ಲ ಸೈನ್ಯೊದೊಟ್ಟುಗು ಪಿರ ಬರ್ಪೆರ್.",
+   "text": "ಪೋರ್ಚುಗೀಸರು ಸುಮ್ಮನೆ ಕೂರಲಿಲ್ಲ… ಅವರು ದೊಡ್ಡ ಸೈನ್ಯದೊಂದಿಗೆ ಮತ್ತೆ ಬರಲಿದ್ದರು.",
    "shot": 5,
-   "card": "ಬರ್ಪಿನ ಭಾಗೊಡು…"
+   "card": "ಮುಂದಿನ ಭಾಗದಲ್ಲಿ…"
   }
  ],
  "shots": [
@@ -42,36 +45,76 @@
    "q": [
     "Portuguese soldier 16th century",
     "Portuguese armour"
-   ]
+   ],
+   "prompt": "Portuguese envoy in 16th-century armour unrolling a scroll before the queen on her throne",
+   "move": "in",
+   "fx": [
+    "lamp"
+   ],
+   "hero": true
   },
   {
    "q": [
     "Portuguese map of India 16th century",
     "Old Goa"
+   ],
+   "prompt": "Old parchment-style map of India's west coast, Goa and coastal ports turning red one by one",
+   "move": "in",
+   "fx": [
+    "lamp",
+    "motes"
    ]
   },
   {
    "q": [
     "Abbakka Chowta",
     "Rani Abbakka"
-   ]
+   ],
+   "prompt": "Close-up of the queen standing up from her throne, tearing the scroll and throwing it down, fierce eyes",
+   "move": "up",
+   "fx": [
+    "lamp",
+    "shake"
+   ],
+   "hero": true
   },
   {
    "q": [
     "Ullal Dargah",
     "Fishing boats Mangalore"
+   ],
+   "prompt": "Her army assembling on the beach: Jain, Hindu and Muslim soldiers and sailors side by side, fishermen with boats",
+   "move": "right",
+   "fx": [
+    "motes",
+    "water"
    ]
   },
   {
    "q": [
     "Portuguese naval battle painting",
     "Portuguese carrack"
+   ],
+   "prompt": "Sea battle in 1555: Portuguese warships firing cannons, small Ullal boats and archers fighting back, Portuguese ships turning away",
+   "move": "in",
+   "fx": [
+    "fire",
+    "smoke",
+    "embers",
+    "shake",
+    "water"
    ]
   },
   {
    "q": [
     "Fort Aguada Goa",
     "Reis Magos fort Goa"
+   ],
+   "prompt": "Angry Portuguese commander in a Goa fort room slamming his fist on a map table",
+   "move": "in",
+   "fx": [
+    "lamp",
+    "shake"
    ]
   }
  ],

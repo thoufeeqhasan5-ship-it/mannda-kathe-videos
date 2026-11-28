@@ -1,38 +1,41 @@
 {
  "id": "02",
- "title_kn": "ಕಡಲ ತಡಿತ ರಾಣಿ",
- "title_en": "Rani Abbakka 1/5: The Queen of the Coast (Tulu)",
+ "title_kn": "ಕಡಲ ತೀರದ ರಾಣಿ",
+ "title_en": "Rani Abbakka 1/5: The Queen of the Coast (Kannada)",
+ "art": "warm painted 2D animation, coastal Karnataka palette: deep blue sea, red laterite, green coconut groves, gold for royalty; soft cinematic lighting; stylised only: fire, silhouettes, smoke; no blood or gore",
+ "character": "dignified Tuluva queen in her 30s-40s, coastal-style saree tied for movement, simple gold jewellery, sword at waist, determined expression.",
+ "seed": 4100,
  "phrases": [
   {
-   "text": "ಪೋರ್ಚುಗೀಸ್ ಸೈನ್ಯೊಗು ಎದುರಾದ್ ನಿಂದಿನ ತುಳುನಾಡ್‌ದ ಒರಿ ರಾಣಿ… ಆಲ್ ಏರ್ ಗೊತ್ತುಂಡಾ?",
+   "text": "ಪೋರ್ಚುಗೀಸ್ ಸೈನ್ಯದ ಎದುರು ನಿಂತ ತುಳುನಾಡಿನ ಒಬ್ಬ ರಾಣಿ… ಅವಳು ಯಾರು ಗೊತ್ತಾ?",
    "shot": 0,
-   "card": "ತುಳುನಾಡ್‌ದ ವೀರ ರಾಣಿ"
+   "card": "ತುಳುನಾಡಿನ ವೀರ ರಾಣಿ"
   },
   {
-   "text": "ನಾಲ್ ನೂದು ಐವ ವರ್ಸೊದ ದುಂಬು, ಮಂಗಳೂರು ಕೈತಲ್‌ದ ಉಳ್ಳಾಲ ಒರಿ ಪೆರ್ಮೆದ ಬಂದರ್ ಆದಿತ್ತ್ಂಡ್. ಮೆಣಸ್, ಅರಿ, ಬಟ್ಟೆ – ಮಾತ ಮೂಲ್ಡ್ದ್ ಅರಬ್ ದೇಸೊಗು ಪೋವೊಂದಿತ್ತ್ಂಡ್.",
+   "text": "ಸುಮಾರು 450 ವರ್ಷಗಳ ಹಿಂದೆ, ಮಂಗಳೂರಿನ ಬಳಿಯ ಉಳ್ಳಾಲ ಒಂದು ಹೆಮ್ಮೆಯ ಬಂದರು ಆಗಿತ್ತು. ಮೆಣಸು, ಅಕ್ಕಿ, ಬಟ್ಟೆ – ಎಲ್ಲವೂ ಇಲ್ಲಿಂದ ಅರಬ್ ದೇಶಗಳಿಗೆ ಹೋಗುತ್ತಿತ್ತು.",
    "shot": 1,
-   "card": "Ullal, 1500s"
+   "say": "ಸುಮಾರು ನಾನೂರ ಐವತ್ತು ವರ್ಷಗಳ ಹಿಂದೆ, ಮಂಗಳೂರಿನ ಬಳಿಯ ಉಳ್ಳಾಲ ಒಂದು ಹೆಮ್ಮೆಯ ಬಂದರು ಆಗಿತ್ತು. ಮೆಣಸು, ಅಕ್ಕಿ, ಬಟ್ಟೆ, ಎಲ್ಲವೂ ಇಲ್ಲಿಂದ ಅರಬ್ ದೇಶಗಳಿಗೆ ಹೋಗುತ್ತಿತ್ತು.",
+   "card": "16ನೇ ಶತಮಾನದ ಉಳ್ಳಾಲ"
   },
   {
-   "text": "ಉಳ್ಳಾಲೊನು ಆಳ್ವೊಂದಿತ್ತಿನವೆರ್ ಚೌಟ ಅರಸುಲು. ತುಳುನಾಡ್‌ದ ಅಳಿಯಕಟ್ಟ್‌ದ ಪ್ರಕಾರ, ಮಾಮೆ ತಿರುಮಲರಾಯೆ ಆಯಿನ ಸೊಸೆ ಅಬ್ಬಕ್ಕನ್ ರಾಣಿ ಮಲ್ತೆ.",
+   "text": "ಉಳ್ಳಾಲವನ್ನು ಆಳುತ್ತಿದ್ದವರು ಚೌಟ ಅರಸರು. ತುಳುನಾಡಿನ ಅಳಿಯಸಂತಾನ ಪದ್ಧತಿಯಂತೆ, ಸೋದರಮಾವ ತಿರುಮಲರಾಯರು ತಮ್ಮ ಸೋದರ ಸೊಸೆ ಅಬ್ಬಕ್ಕಳನ್ನು ರಾಣಿಯನ್ನಾಗಿ ಮಾಡಿದರು.",
    "shot": 2,
-   "card": "ಚೌಟ ವಂಶ · Aliyasantana",
-   "pause_after": 0.6
+   "card": "ಚೌಟ ವಂಶ · ಅಳಿಯಸಂತಾನ"
   },
   {
-   "text": "ಮಾಮೆ ಆಲೆಗ್ ಕತ್ತಿ, ಬಿಲ್ಲ್-ಅಂಬು, ಕುದುರೆ ಸವಾರಿ, ಯುದ್ಧದ ಉಪಾಯೊಲು – ಮಾತಲಾ ಕಲ್ಪಾಯೆ.",
+   "text": "ಮಾವ ಅವಳಿಗೆ ಕತ್ತಿ, ಬಿಲ್ಲು-ಬಾಣ, ಕುದುರೆ ಸವಾರಿ, ಯುದ್ಧ ತಂತ್ರ – ಎಲ್ಲವನ್ನೂ ಕಲಿಸಿದರು.",
    "shot": 3,
    "pause_after": 1.5
   },
   {
-   "text": "ಆಲ್ ಮಂಗಳೂರುದ ಬಂಗ ಅರಸ ಲಕ್ಷ್ಮಪ್ಪ ಅರಸನ್ ಮದಿಮೆ ಆಯಲ್. ಆಂಡ ಆ ಸಂಬಂಧ ಮುಟ್ಟ ಒರಿ ದಿನ ಮುರಿಂಡ್… ಆ ವಿಷಯ ಬೊಕ್ಕ ಪೆರಿಯ ಅಪಾಯ ಆಂಡ್.",
+   "text": "ಅವಳು ಮಂಗಳೂರಿನ ಬಂಗ ಅರಸ ಲಕ್ಷ್ಮಪ್ಪ ಅರಸರನ್ನು ಮದುವೆಯಾದಳು. ಆದರೆ ಆ ಸಂಬಂಧ ಒಂದು ದಿನ ಮುರಿದುಹೋಯಿತು… ಅದೇ ಮುಂದೆ ದೊಡ್ಡ ಅಪಾಯವಾಯಿತು.",
    "shot": 4,
-   "pause_after": 1.5
+   "pause_after": 1.0
   },
   {
-   "text": "ಆ ಪೊರ್ತುಡು, ಕಡಲ್‌ಡ್ದ್ ಒರಿ ಪೊಸ ಅಪಾಯ ಬರೊಂದಿತ್ತ್ಂಡ್ – ಪೋರ್ಚುಗೀಸ್ ಕಪ್ಪಲ್‌ಲು!",
+   "text": "ಅದೇ ಹೊತ್ತಿಗೆ, ಸಮುದ್ರದಿಂದ ಒಂದು ಹೊಸ ಅಪಾಯ ಬರುತ್ತಿತ್ತು – ಪೋರ್ಚುಗೀಸ್ ಹಡಗುಗಳು!",
    "shot": 5,
-   "card": "ಬರ್ಪಿನ ಭಾಗೊಡು… (Next part…)"
+   "card": "ಮುಂದಿನ ಭಾಗದಲ್ಲಿ…"
   }
  ],
  "shots": [
@@ -40,37 +43,76 @@
    "q": [
     "Abbakka Chowta statue",
     "Ullal Queen Abbakka Devi"
-   ]
+   ],
+   "prompt": "Night sea with crashing waves, silhouette of a queen holding a sword on a cliff above burning wooden ships, dramatic orange glow",
+   "move": "in",
+   "fx": [
+    "night",
+    "fire",
+    "embers"
+   ],
+   "hero": true
   },
   {
    "q": [
     "Mangalore old port",
     "Dhow Mangalore"
+   ],
+   "prompt": "Busy 16th-century Ullal port near Mangaluru in daylight, wooden sailing ships, sacks of pepper and rice, Arab traders, coconut palms",
+   "move": "right",
+   "fx": [
+    "motes",
+    "water"
    ]
   },
   {
    "q": [
     "Chowta palace Moodabidri",
     "Savira Kambada Basadi Moodbidri"
-   ]
+   ],
+   "prompt": "Jain-style palace courtyard with stone pillars, an older king placing a gold crown on a young woman's head, courtiers watching",
+   "move": "in",
+   "fx": [
+    "motes"
+   ],
+   "hero": true
   },
   {
    "q": [
     "Talwar sword",
     "Kalaripayattu"
-   ]
+   ],
+   "prompt": "Training montage of the young queen: sword practice, archery, horse riding on a beach, studying a war map by oil lamp",
+   "move": "left",
+   "fx": [
+    "motes"
+   ],
+   "hero": true
   },
   {
    "q": [
     "Netravati river Mangalore",
     "Hindu wedding Karnataka"
-   ]
+   ],
+   "prompt": "Royal wedding scene that splits in two; the husband in royal dress walks away toward a distant fort town",
+   "move": "out",
+   "fx": [
+    "lamp"
+   ],
+   "hero": true
   },
   {
    "q": [
     "Portuguese carrack",
     "Portuguese ships 16th century"
-   ]
+   ],
+   "prompt": "Portuguese caravels with red-cross sails on the horizon; the queen on the shore turns to look, wind in her saree",
+   "move": "in",
+   "fx": [
+    "water",
+    "motes"
+   ],
+   "hero": true
   }
  ],
  "caption": "ರಾಣಿ ಅಬ್ಬಕ್ಕ ಚೌಟ – ಉಳ್ಳಾಲದ ಅಭಯ ರಾಣಿ (ಭಾಗ 1/5) 🔥\n\n#RaniAbbakka #AbbakkaChowta #Ullal #Tulunadu #TuluHistory #ManndaKathe #ತುಳುನಾಡ್ #ಅಬ್ಬಕ್ಕ #Mangaluru #KarnatakaHistory"

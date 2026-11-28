@@ -4,7 +4,11 @@ Turns a Tulu script in `topics/` into a 9:16 short with voice, Wikimedia Commons
 Runs free on GitHub Actions.
 
 ## Make a video
-Actions → **Make Tulu video** → Run workflow → topic `01`, voice `Suresh` → Run.
+Actions → **Make Mannda Kathe video** → Run workflow → topic `01`, voice `Suresh`, style → Run.
+
+Styles:
+- `animated` — free AI paintings (Pollinations.ai, falling back to Hugging Face FLUX with `HF_TOKEN`) made from each shot's `prompt`, animated with a depth (2.5D) camera move and effects (`fx`: night, fire, embers, smoke, water, sun, lamp, motes, shake). Shots without a `prompt`, or whose painting fails, use a Commons photo from `q`. See `scripts/animate.py`.
+- `photo` — Wikimedia Commons photos with a slow zoom.
 
 ## Add a new video
 Add `topics/02.json`, `topics/03.json` … in the same format as `topics/01.json`.

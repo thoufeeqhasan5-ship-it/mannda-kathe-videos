@@ -1,37 +1,41 @@
 {
  "id": "06",
- "title_kn": "ಅಭಯ ರಾಣಿ ಇನಿಲಾ ಬದ್ಕ್‌ದುಲ್ಲಲ್",
- "title_en": "Rani Abbakka 5/5: Abhaya Rani Lives On (Tulu)",
+ "title_kn": "ಅಭಯ ರಾಣಿ ಇಂದಿಗೂ ಜೀವಂತ",
+ "title_en": "Rani Abbakka 5/5: Abhaya Rani Lives On (Kannada)",
+ "art": "warm painted 2D animation, coastal Karnataka palette: deep blue sea, red laterite, green coconut groves, gold for royalty; soft cinematic lighting; stylised only: fire, silhouettes, smoke; no blood or gore",
+ "character": "dignified Tuluva queen in her 30s-40s, coastal-style saree tied for movement, simple gold jewellery, sword at waist, determined expression.",
+ "seed": 4104,
  "phrases": [
   {
-   "text": "ಜನಪದ ಕತೆಲೆಡ್ ಪನ್ಪಿನಿ – ಅಬ್ಬಕ್ಕ ಅಗ್ನಿಬಾಣ ಬುಡ್ದು ಪೋರ್ಚುಗೀಸ್ ಕಪ್ಪಲ್‌ಲೆಗ್ ಕಿಚ್ಚ್ ಪಾಡಿಯಲ್ ಪಂಡ್ದ್.",
+   "text": "ಜನಪದ ಕಥೆಗಳು ಹೇಳುತ್ತವೆ – ಅಬ್ಬಕ್ಕ ಅಗ್ನಿಬಾಣ ಬಿಟ್ಟು ಪೋರ್ಚುಗೀಸ್ ಹಡಗುಗಳಿಗೆ ಬೆಂಕಿ ಹಚ್ಚಿದಳಂತೆ.",
    "shot": 0,
-   "card": "ಜನಪದ ಕತೆ (Folk legend)",
+   "card": "ಜನಪದ ಕಥೆ",
    "pause_after": 1.5
   },
   {
-   "text": "ಜನೊಕುಲೆಗ್ ಹೆದರಿಕೆ ಇಜ್ಜಂದಿನ ಬದುಕು ಕೊರಿನ ರಾಣಿ – ಅಂಚಾದ್ ಆಲೆನ್ \"ಅಭಯ ರಾಣಿ\" ಪಂಡ್ದ್ ಲೆತ್ತೆರ್.",
+   "text": "ಜನರಿಗೆ ಭಯವಿಲ್ಲದ ಬದುಕು ಕೊಟ್ಟ ರಾಣಿ – ಅದಕ್ಕೇ ಅವಳನ್ನು \"ಅಭಯ ರಾಣಿ\" ಎಂದು ಕರೆದರು.",
    "shot": 1,
    "card": "ಅಭಯ ರಾಣಿ",
    "pause_after": 1.5
   },
   {
-   "text": "ಆಲೆನ ಬೊಕ್ಕಲಾ ಉಳ್ಳಾಲೊಡು ಅಬ್ಬಕ್ಕ ಪನ್ಪಿನ ರಾಣಿಲು ಪೋರ್ಚುಗೀಸ್‌ಲೆನ್ ಎದುರಿಸಾಯೆರ್. ಚರಿತ್ರೆಡ್ ಒಂಜಿ ಅತ್ತ್, ಇಂಚಿನ ರಾಣಿಲು ಇತ್ತೆರ್ ಪನ್ಪೆರ್.",
+   "text": "ಅವಳ ನಂತರವೂ ಉಳ್ಳಾಲದಲ್ಲಿ ಅಬ್ಬಕ್ಕ ಎಂಬ ಹೆಸರಿನ ರಾಣಿಯರು ಪೋರ್ಚುಗೀಸರನ್ನು ಎದುರಿಸಿದರು. ಇಂಥ ರಾಣಿಯರು ಒಬ್ಬರಲ್ಲ, ಹಲವರು ಇದ್ದರು ಎನ್ನುತ್ತಾರೆ ಇತಿಹಾಸಕಾರರು.",
    "shot": 2
   },
   {
-   "text": "ಇನಿಲಾ ಯಕ್ಷಗಾನೊಡು, ಪಾಡ್ದನೊಡು ಆಲೆನ ಕತೆ ಉಂಡು. ಉಳ್ಳಾಲೊಡು ಬೊಕ್ಕ ಬೆಂಗಳೂರುಡು ಆಲೆನ ಪ್ರತಿಮೆ ಉಂಡು. ಭಾರತದ ಕರಾವಳಿ ಕಾವಲ್ ಪಡೆದ ಕಪ್ಪಲ್‌ಗ್ಲಾ ಆಲೆನ ಪುದರ್!",
+   "text": "ಇಂದಿಗೂ ಯಕ್ಷಗಾನದಲ್ಲಿ, ಪಾಡ್ದನಗಳಲ್ಲಿ ಅವಳ ಕಥೆ ಇದೆ. ಉಳ್ಳಾಲ ಮತ್ತು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಅವಳ ಪ್ರತಿಮೆಗಳಿವೆ. ಭಾರತೀಯ ಕರಾವಳಿ ಕಾವಲು ಪಡೆಯ ಹಡಗಿಗೂ ಅವಳ ಹೆಸರು!",
    "shot": 3,
-   "pause_after": 1.4
+   "pause_after": 1.5
   },
   {
-   "text": "ಝಾನ್ಸಿ ರಾಣಿಡ್ದ್ ಮುನ್ನೂದು ವರ್ಸ ದುಂಬೇ, ತುಳುನಾಡ್‌ದ ಈ ರಾಣಿ ವಿದೇಸಿ ಆಳ್ವಿಕೆಗ್ ಎದುರಾದ್ ನಿಂದಲ್.",
+   "text": "ಝಾನ್ಸಿ ರಾಣಿಗಿಂತ ಸುಮಾರು 300 ವರ್ಷ ಮೊದಲೇ, ತುಳುನಾಡಿನ ಈ ರಾಣಿ ವಿದೇಶಿ ಆಳ್ವಿಕೆಯ ವಿರುದ್ಧ ನಿಂತಳು.",
    "shot": 4,
+   "say": "ಝಾನ್ಸಿ ರಾಣಿಗಿಂತ ಸುಮಾರು ಮುನ್ನೂರು ವರ್ಷ ಮೊದಲೇ, ತುಳುನಾಡಿನ ಈ ರಾಣಿ ವಿದೇಶಿ ಆಳ್ವಿಕೆಯ ವಿರುದ್ಧ ನಿಂತಳು.",
    "card": "ಭಾರತದ ಮೊದಲ ಮಹಿಳಾ ಸ್ವಾತಂತ್ರ್ಯ ಹೋರಾಟಗಾರ್ತಿ",
    "pause_after": 1.5
   },
   {
-   "text": "ಮಣ್ಣ್‌ದ ಕತೆ – ನಮ್ಮ ಮಣ್ಣ್‌ದ ವೀರೆರೆನ ಕತೆ. ಫಾಲೋ ಮಲ್ಪುಲೆ!",
+   "text": "ಮಣ್ಣ್‌ದ ಕತೆ – ನಮ್ಮ ಮಣ್ಣಿನ ವೀರರ ಕಥೆಗಳು. ಫಾಲೋ ಮಾಡಿ!",
    "shot": 5
   }
  ],
@@ -40,36 +44,75 @@
    "q": [
     "Yakshagana",
     "Yakshagana performance"
-   ]
+   ],
+   "prompt": "Mythic glowing scene: the queen's archers shooting fire arrows at ships at night, painterly legend style",
+   "move": "up",
+   "fx": [
+    "night",
+    "fire",
+    "embers"
+   ],
+   "hero": true
   },
   {
    "q": [
     "Dakshina Kannada village",
     "Coconut palms Ullal"
-   ]
+   ],
+   "prompt": "Villagers bowing respectfully as the queen passes; mothers holding children, coconut palms",
+   "move": "right",
+   "fx": [
+    "sun",
+    "motes"
+   ],
+   "hero": true
   },
   {
    "q": [
     "Pietro Della Valle",
     "Pietro della Valle portrait"
+   ],
+   "prompt": "A later queen of Ullal on the throne; a 17th-century European traveller bowing before her",
+   "move": "in",
+   "fx": [
+    "lamp",
+    "motes"
    ]
   },
   {
    "q": [
     "ICGS Rani Abbakka",
     "Rani Abbakka statue Ullal"
+   ],
+   "prompt": "Present-day montage: Yakshagana performer dressed as a warrior queen, a folk singer, a bronze statue of a queen on horseback in a town circle, a modern coast guard patrol ship at sea",
+   "move": "out",
+   "fx": [
+    "motes"
    ]
   },
   {
    "q": [
     "Ullal beach sunset",
     "Someshwara beach Ullal"
-   ]
+   ],
+   "prompt": "Slow close-up of the queen's face at sunset over the Ullal sea, determined and calm",
+   "move": "in",
+   "fx": [
+    "sun",
+    "water"
+   ],
+   "hero": true
   },
   {
    "q": [
     "Abbakka Chowta statue",
     "Ullal Queen Abbakka Devi"
+   ],
+   "prompt": "Ullal coastline at golden sunset, coconut palms, calm sea, empty beach",
+   "move": "out",
+   "fx": [
+    "sun",
+    "motes"
    ]
   }
  ],

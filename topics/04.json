@@ -1,39 +1,45 @@
 {
  "id": "04",
- "title_kn": "ಇರ್ಲ್‌ದ ಧಾಳಿ",
- "title_en": "Rani Abbakka 3/5: The Night Attack (Tulu)",
+ "title_kn": "ರಾತ್ರಿಯ ದಾಳಿ",
+ "title_en": "Rani Abbakka 3/5: The Night Attack (Kannada)",
+ "art": "warm painted 2D animation, coastal Karnataka palette: deep blue sea, red laterite, green coconut groves, gold for royalty; soft cinematic lighting; stylised only: fire, silhouettes, smoke; no blood or gore",
+ "character": "dignified Tuluva queen in her 30s-40s, coastal-style saree tied for movement, simple gold jewellery, sword at waist, determined expression.",
+ "seed": 4102,
  "phrases": [
   {
-   "text": "ಸಾವಿರದ ಐನೂದು ಅಜವತ್ತೇಳ್-ಅಜವತ್ತೆಣ್ಮ… ಜನರಲ್ ಜೊವಾವೊ ಪೈಶೋತೊ ಮಲ್ಲ ಕಪ್ಪಲ್ ಪಡೆದೊಟ್ಟುಗು ಉಳ್ಳಾಲೊಗು ಬತ್ತೆ.",
+   "text": "1567–68… ಜನರಲ್ ಜೊವಾವೊ ಪೈಶೋತೊ ದೊಡ್ಡ ನೌಕಾಪಡೆಯೊಂದಿಗೆ ಉಳ್ಳಾಲಕ್ಕೆ ಬಂದ.",
    "shot": 0,
+   "say": "ಸಾವಿರದ ಐನೂರ ಅರವತ್ತೇಳು, ಅರವತ್ತೆಂಟು… ಜನರಲ್ ಜೊವಾವೊ ಪೈಶೋತೊ ದೊಡ್ಡ ನೌಕಾಪಡೆಯೊಂದಿಗೆ ಉಳ್ಳಾಲಕ್ಕೆ ಬಂದ.",
    "card": "1567–68"
   },
   {
-   "text": "ಈ ಸರಿ ಆರ್ ಉಳ್ಳಾಲೊನು ವಶ ಮಲ್ತೆರ್. ಅರಮನೆಗ್ಲಾ ನುಗ್ಗಿಯೆರ್. ಆಂಡ ರಾಣಿ ಅಲ್ಪ ಇತ್ತಿಜಲ್!",
+   "text": "ಈ ಬಾರಿ ಅವರು ಉಳ್ಳಾಲವನ್ನು ವಶಪಡಿಸಿಕೊಂಡರು. ಅರಮನೆಗೂ ನುಗ್ಗಿದರು. ಆದರೆ ರಾಣಿ ಅಲ್ಲಿ ಇರಲಿಲ್ಲ!",
    "shot": 1,
    "pause_after": 1.5
   },
   {
-   "text": "ಅಬ್ಬಕ್ಕ ತಪ್ಪಿಸಾದ್ ಒರಿ ಮಸೀದಿಡ್ ಆಸರೆ ದೆತ್ತೊಂಡಲ್. ಆಲೆನ ಜನೊಕುಲು ಆಲೆನ್ ಕಾತೆರ್.",
+   "text": "ಅಬ್ಬಕ್ಕ ತಪ್ಪಿಸಿಕೊಂಡು ಒಂದು ಮಸೀದಿಯಲ್ಲಿ ಆಶ್ರಯ ಪಡೆದಳು. ಅವಳ ಜನರೇ ಅವಳನ್ನು ಕಾಪಾಡಿದರು.",
    "shot": 2,
    "pause_after": 1.5
   },
   {
-   "text": "ಅವೇ ಇರ್ಲ್, ಆಲ್ ಇರ್ನೂದು ವೀರೆರೆನ್ ಒಟ್ಟು ಮಲ್ತಲ್.",
+   "text": "ಅದೇ ರಾತ್ರಿ, ಅವಳು 200 ವೀರರನ್ನು ಒಟ್ಟುಗೂಡಿಸಿದಳು.",
    "shot": 3,
-   "card": "200 ವೀರೆರ್",
+   "say": "ಅದೇ ರಾತ್ರಿ, ಅವಳು ಇನ್ನೂರು ವೀರರನ್ನು ಒಟ್ಟುಗೂಡಿಸಿದಳು.",
+   "card": "200 ವೀರರು",
    "pause_after": 1.5
   },
   {
-   "text": "ಆರ್ ಪೋರ್ಚುಗೀಸ್ ಶಿಬಿರೊಗು ನುಗ್ಗಿಯೆರ್. ಜನರಲ್ ಪೈಶೋತೊ ಸೈತೆ. ಎಪ್ಪದ್ ಪೋರ್ಚುಗೀಸ್ ಸೈನಿಕೆರ್ ಸೆರೆ ಸಿಕ್ಕಿಯೆರ್. ಒರಿತಿನಕುಲು ಕಡಲ್‌ಗ್ ಬಲಿಪುದು ಪೋಯೆರ್!",
+   "text": "ಅವರು ಪೋರ್ಚುಗೀಸ್ ಶಿಬಿರಕ್ಕೆ ನುಗ್ಗಿದರು. ಜನರಲ್ ಪೈಶೋತೊ ಸತ್ತ. 70 ಪೋರ್ಚುಗೀಸ್ ಸೈನಿಕರು ಸೆರೆ ಸಿಕ್ಕರು. ಉಳಿದವರು ಸಮುದ್ರದ ಕಡೆಗೆ ಓಡಿಹೋದರು!",
    "shot": 4,
-   "card": "Peixoto ✕ · 70 prisoners",
+   "say": "ಅವರು ಪೋರ್ಚುಗೀಸ್ ಶಿಬಿರಕ್ಕೆ ನುಗ್ಗಿದರು. ಜನರಲ್ ಪೈಶೋತೊ ಸತ್ತ. ಎಪ್ಪತ್ತು ಪೋರ್ಚುಗೀಸ್ ಸೈನಿಕರು ಸೆರೆ ಸಿಕ್ಕರು. ಉಳಿದವರು ಸಮುದ್ರದ ಕಡೆಗೆ ಓಡಿಹೋದರು!",
+   "card": "ಪೈಶೋತೊ ಹತ · 70 ಸೆರೆಯಾಳುಗಳು",
    "pause_after": 1.5
   },
   {
-   "text": "ಒರಿ ಇರ್ಲ್‌ಡ್ ಉಳ್ಳಾಲ ಪಿರ ರಾಣಿನ ಕೈಕ್ ಬತ್ತ್ಂಡ್. ಆಂಡ ಕತೆ ಮುಗಿಂಡಿಜಿ…",
+   "text": "ಒಂದೇ ರಾತ್ರಿಯಲ್ಲಿ ಉಳ್ಳಾಲ ಮತ್ತೆ ರಾಣಿಯ ಕೈಗೆ ಬಂತು. ಆದರೆ ಕಥೆ ಇನ್ನೂ ಮುಗಿದಿಲ್ಲ…",
    "shot": 5,
-   "card": "ಬರ್ಪಿನ ಭಾಗೊಡು…"
+   "card": "ಮುಂದಿನ ಭಾಗದಲ್ಲಿ…"
   }
  ],
  "shots": [
@@ -41,36 +47,78 @@
    "q": [
     "Livro das Armadas",
     "Portuguese carrack"
+   ],
+   "prompt": "Eight Portuguese warships arriving at dawn off the Ullal coast, cannons smoking",
+   "move": "in",
+   "fx": [
+    "smoke",
+    "water",
+    "sun"
    ]
   },
   {
    "q": [
     "Ullal Mangalore",
     "Someshwara temple Ullal"
+   ],
+   "prompt": "Portuguese soldiers entering an empty royal court, the throne empty, banners torn",
+   "move": "in",
+   "fx": [
+    "motes"
    ]
   },
   {
    "q": [
     "Zeenath Baksh Masjid Mangalore",
     "Ullal Dargah"
-   ]
+   ],
+   "prompt": "Moonlit night, cloaked queen entering a small coastal mosque with a tiled roof, elders welcoming her inside",
+   "move": "in",
+   "fx": [
+    "night",
+    "lamp"
+   ],
+   "hero": true
   },
   {
    "q": [
     "Coconut grove Mangalore",
     "Coconut palms Ullal"
-   ]
+   ],
+   "prompt": "Torch-lit gathering of about 200 warriors in a coconut grove at night, the queen drawing her sword",
+   "move": "in",
+   "fx": [
+    "night",
+    "fire",
+    "embers"
+   ],
+   "hero": true
   },
   {
    "q": [
     "Indian archers painting",
     "Portuguese soldiers India painting"
+   ],
+   "prompt": "Stylised night raid on a Portuguese camp: flaming arrows, tents on fire, soldiers fleeing to ships, silhouettes only, no blood",
+   "move": "in",
+   "fx": [
+    "night",
+    "fire",
+    "embers",
+    "smoke",
+    "shake"
    ]
   },
   {
    "q": [
     "Ullal beach",
     "Someshwara beach Ullal"
+   ],
+   "prompt": "Sunrise over Ullal, the queen's flag rising again over the fort",
+   "move": "up",
+   "fx": [
+    "sun",
+    "motes"
    ]
   }
  ],

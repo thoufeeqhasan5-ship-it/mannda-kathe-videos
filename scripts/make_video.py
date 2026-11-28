@@ -5,6 +5,7 @@ Mannda Kathe — makes one Tulu short (1080x1920 MP4).
   python scripts/make_video.py --topic 05
   python scripts/make_video.py --topic 05 --speaker Anu
   python scripts/make_video.py --topic 05 --test     # no internet: tone instead of voice, placeholder photos
+  python scripts/make_video.py --topic 05 --style animated   # AI paintings with 2.5D motion (scripts/animate.py)
 
 Voice:  AI4Bharat Indic Parler-TTS (Apache-2.0), Kannada speaker Suresh (default) or Anu.
         If a file voice/<topic>.wav or .m4a exists in the repo, that recording is used instead.
@@ -128,10 +129,12 @@ def commons_search(query, n=25):
     return out
 
 
-def fetch_photos(shots, outdir):
+def fetch_photos(shots, outdir, only=None):
     import requests
     used, got = set(), []
     for k, s in enumerate(shots):
+        if only is not None and k not in only:
+            got.append(None); continue
         chosen = None
         for q in s["q"]:
             try:
@@ -220,6 +223,7 @@ def main():
     ap.add_argument("--topic", required=True)
     ap.add_argument("--speaker", default=os.getenv("SPEAKER", "Suresh"))
     ap.add_argument("--test", action="store_true")
+    ap.add_argument("--style", choices=["photo", "animated"], default=os.getenv("STYLE") or "photo")
     a = ap.parse_args()
     topic = json.loads((ROOT / "topics" / f"{a.topic}.json").read_text(encoding="utf-8"))
     shutil.rmtree(WORK, ignore_errors=True); WORK.mkdir(parents=True); OUT.mkdir(exist_ok=True)
@@ -268,8 +272,28 @@ def main():
     end_start = voice_end + 0.5
     total_dur = end_start + END_CARD
 
-    # 3. photos and shots
-    photos = test_photos(shots, WORK) if a.test else fetch_photos(shots, WORK)
+    # 3. pictures and shots
+    animated = a.style == "animated"
+    seed = int(topic.get("seed", 7))
+    photos = [None] * len(shots)
+    if animated:
+        import animate
+        for k, s in enumerate(shots):
+            if not s.get("prompt"):
+                continue
+            path = WORK / f"paint_{k:02d}.jpg"
+            src = (animate.test_painting(k, path) if a.test else
+                   animate.paint(animate.build_prompt(topic, s), seed + k, path))
+            if src:
+                photos[k] = {"path": path, "title": f"Shot {k + 1}: AI illustration", "artist": src,
+                             "licence": "AI-generated", "page": s["prompt"], "ai": True}
+                log(f"shot {k}: AI painting from {src}")
+            else:
+                log(f"shot {k}: no AI painting, using a Commons photo")
+    missing = {k for k, p in enumerate(photos) if p is None}
+    if missing:
+        stock = test_photos(shots, WORK) if a.test else fetch_photos(shots, WORK, only=missing)
+        photos = [p or (stock[k] if k < len(stock) else None) for k, p in enumerate(photos)]
     shot_start = {}
     for i, ph in enumerate(phrases):
         shot_start.setdefault(ph.get("shot", 0), segs[i][0] if i else 0.0)
@@ -283,9 +307,17 @@ def main():
         still = WORK / f"still_{j:02d}.jpg"
         compose_still(p["path"], still)
         clip = WORK / f"clip_{j:02d}.mp4"
-        kenburns(still, en - st, j, clip)
+        if animated:
+            sh = shots[k] if k < len(shots) else {}
+            img = animate.cover(p["path"] if p.get("ai") else still)
+            animate.animate(img, animate.depth(img, test=a.test), en - st, sh.get("move", "in"), sh.get("fx", []),
+                            seed * 31 + j, clip, fade_in=0.25 if j else 0)
+            log(f"shot {k}: animated {en - st:.1f}s ({sh.get('move', 'in')}, {', '.join(sh.get('fx', [])) or 'no fx'})")
+        else:
+            kenburns(still, en - st, j, clip)
         clips.append(clip)
-        credits.append({"text": f"Photo: {p['artist']} · {p['licence']} · Wikimedia Commons" if not a.test else "Photo: test",
+        credits.append({"text": "AI illustration" if p.get("ai") else
+                        f"Photo: {p['artist']} · {p['licence']} · Wikimedia Commons" if not a.test else "Photo: test",
                         "start": round(st, 3), "end": round(en, 3)})
     # end card background (black) is drawn by the overlay
     lst = WORK / "clips.txt"
