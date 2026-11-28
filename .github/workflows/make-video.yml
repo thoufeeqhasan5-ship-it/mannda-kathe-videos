@@ -34,8 +34,11 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Install ffmpeg (fast static build)
-        uses: FedericoCarboni/setup-ffmpeg@v3
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg
+          ffmpeg -version | head -1
 
       - name: Cache the voice model
         uses: actions/cache@v4
